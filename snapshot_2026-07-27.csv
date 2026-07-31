@@ -1,0 +1,117 @@
+Ticker,HBL_Score,Price,Quality_Tag,Vol_Spike_x,Result_Age_Days,Blast,OneOff_Check,CFO_PAT_x
+APARINDS,85.9,13889.0,⭐ QUALITY (trend upar + cash asli),1.07,0,✅,✅ operations-driven,0.82
+THYROCARE,85.4,564.2,⭐ QUALITY (trend upar + cash asli),1.76,0,✅,🚩 ONE-OFF SUSPECT,1.77
+HATSUN,84.2,886.8,⭐ QUALITY (trend upar + cash asli),1.27,0,✅,✅ operations-driven,3.44
+ADANIENSOL,83.9,1702.2,⭐ QUALITY (trend upar + cash asli),1.08,0,✅,✅ operations-driven,5.2
+ATUL,80.8,6407.5,😐 average,1.56,0,✅,✅ operations-driven,1.39
+DMART,80.7,4018.8,⭐ QUALITY (trend upar + cash asli),1.27,0,✅,✅ operations-driven,1.07
+NESTLEIND,79.8,1443.5,⭐ QUALITY (trend upar + cash asli),1.23,0,❌,✅ operations-driven,1.02
+WELCORP,79.2,1596.9,⭐ QUALITY (trend upar + cash asli),1.74,0,❌,✅ operations-driven,1.2
+BEPL,79.1,121.8,⚠️ mixed signals,4.93,0,✅,✅ operations-driven,0.96
+PAYTM,77.8,1283.2,⚠️ mixed signals,1.34,0,✅,✅ operations-driven,—
+GABRIEL,76.5,1363.5,⭐ QUALITY (trend upar + cash asli),1.85,0,❌,✅ operations-driven,1.07
+KARURVYSYA,76.3,338.9,⭐ QUALITY (trend upar + cash asli),1.78,0,✅,❓ op data nahi,1.13
+HINDZINC,75.2,532.0,😐 average,0.44,0,✅,✅ operations-driven,1.41
+ADANIPOWER,74.6,213.7,😐 average,0.92,0,✅,✅ operations-driven,1.13
+JSWENERGY,73.7,551.7,⭐ QUALITY (trend upar + cash asli),0.81,0,❌,✅ operations-driven,2.98
+LAURUSLABS,73.5,1601.2,😐 average,1.24,0,✅,✅ operations-driven,1.77
+SHYAMMETL,73.1,1027.4,⭐ QUALITY (trend upar + cash asli),1.29,0,❌,✅ operations-driven,1.82
+GRANULES,71.7,833.5,😐 average,1.22,0,✅,✅ operations-driven,1.41
+JUSTDIAL,71.0,729.0,😐 average,5.24,0,❌,✅ operations-driven,0.63
+INDIAMART,68.7,1759.9,⭐ QUALITY (trend upar + cash asli),1.14,0,❌,✅ operations-driven,1.43
+ADANIGREEN,68.2,1395.1,⭐ QUALITY (trend upar + cash asli),0.81,0,✅,🚩 ONE-OFF SUSPECT,6.59
+JUBLINGREA,67.8,725.5,🚩 CYCLICAL TRAP (5-saal me gira),2.05,0,✅,✅ operations-driven,1.89
+MOTILALOFS,67.0,872.0,🚩 CASH PROBLEM,1.2,0,✅,✅ operations-driven,-1.07
+SONACOMS,66.3,718.0,⭐ QUALITY (trend upar + cash asli),1.29,0,❌,✅ operations-driven,1.24
+TANLA,66.2,599.8,😐 average,2.13,0,❌,✅ operations-driven,1.02
+SCHAEFFLER,66.1,4107.7,⭐ QUALITY (trend upar + cash asli),0.68,0,❌,✅ operations-driven,0.97
+UJJIVANSFB,66.1,70.7,🚩 CYCLICAL TRAP (5-saal me gira),1.82,0,✅,❓ op data nahi,1.72
+BAJAJCON,66.0,549.8,😐 average,0.99,0,✅,✅ operations-driven,0.79
+JIOFIN,66.0,234.7,🚩 CASH PROBLEM,1.1,0,✅,✅ operations-driven,-5.02
+JSWINFRA,66.0,322.7,⭐ QUALITY (trend upar + cash asli),1.48,0,❌,✅ operations-driven,1.57
+HERITGFOOD,65.9,335.3,⭐ QUALITY (trend upar + cash asli),0.87,0,❌,✅ operations-driven,1.55
+LTTS,65.1,3418.1,😐 average,1.51,0,❌,✅ operations-driven,1.13
+ORIENTCEM,64.6,133.8,⚠️ mixed signals,0.74,0,❌,✅ operations-driven,0.97
+ACE,64.5,1039.4,⭐ QUALITY (trend upar + cash asli),1.8,0,❌,✅ operations-driven,1.16
+VMART,64.1,724.7,😐 average,0.17,0,✅,✅ operations-driven,21.74
+HCLTECH,63.5,1271.0,😐 average,1.15,0,❌,✅ operations-driven,1.28
+POLYCAB,63.3,8907.5,⭐ QUALITY (trend upar + cash asli),1.02,0,❌,✅ operations-driven,1.08
+JSWSTEEL,63.1,1240.8,😐 average,0.98,0,❌,✅ operations-driven,2.1
+GRINDWELL,63.1,2011.6,😐 average,1.54,0,❌,✅ operations-driven,1.15
+SRF,62.7,2664.7,⚠️ mixed signals,1.2,0,✅,✅ operations-driven,1.52
+BAJAJ-AUTO,62.2,11130.0,🚩 CASH PROBLEM,1.32,0,✅,✅ operations-driven,0.41
+MASTEK,61.8,1690.9,⭐ QUALITY (trend upar + cash asli),1.04,0,❌,✅ operations-driven,1.07
+GLOBUSSPR,61.7,880.5,⚠️ mixed signals,1.6,0,✅,✅ operations-driven,1.81
+JKCEMENT,61.5,5649.0,⭐ QUALITY (trend upar + cash asli),1.25,0,❌,✅ operations-driven,2.33
+SOBHA,61.4,1362.3,⭐ QUALITY (trend upar + cash asli),2.02,0,❌,✅ operations-driven,5.5
+ATGL,61.0,652.8,⭐ QUALITY (trend upar + cash asli),0.37,0,❌,✅ operations-driven,1.55
+NEWGEN,61.0,505.7,⭐ QUALITY (trend upar + cash asli),1.41,0,❌,✅ operations-driven,0.83
+ULTRACEMCO,60.8,11846.0,⭐ QUALITY (trend upar + cash asli),0.84,0,❌,✅ operations-driven,1.75
+HDFCLIFE,60.7,555.0,⚠️ mixed signals,1.0,0,❌,❓ op data nahi,—
+TECHM,60.2,1559.5,⚠️ mixed signals,1.08,0,❌,✅ operations-driven,1.47
+TCS,60.0,2254.3,😐 average,1.06,0,❌,✅ operations-driven,1.01
+HEG,59.6,643.2,🚩 CYCLICAL TRAP (5-saal me gira),1.26,0,❌,✅ operations-driven,0.94
+TVSMOTOR,59.3,3870.2,🚩 CASH PROBLEM,1.22,0,✅,✅ operations-driven,-0.03
+TRIDENT,59.1,25.1,⚠️ mixed signals,0.76,0,❌,✅ operations-driven,2.22
+BHEL,59.0,417.3,⭐ QUALITY (trend upar + cash asli),1.2,0,❌,✅ operations-driven,1.17
+HAVELLS,59.0,1226.9,⭐ QUALITY (trend upar + cash asli),1.39,0,❌,✅ operations-driven,1.02
+HFCL,58.9,196.9,🚩 CASH PROBLEM,0.64,0,✅,✅ operations-driven,0.19
+ICICIBANK,58.7,1432.9,⭐ QUALITY (trend upar + cash asli),0.8,0,❌,❓ op data nahi,1.87
+MAHLIFE,58.1,374.6,🚩 CASH PROBLEM,1.84,0,❌,✅ operations-driven,-3.39
+INDIACEM,57.8,407.0,⚠️ mixed signals,0.76,0,❌,✅ operations-driven,—
+PNB,57.8,110.4,⭐ QUALITY (trend upar + cash asli),1.08,0,❌,❓ op data nahi,0.86
+RELIANCE,56.5,1278.0,😐 average,0.77,0,❌,✅ operations-driven,2.25
+FEDERALBNK,56.1,354.3,⭐ QUALITY (trend upar + cash asli),0.82,0,❌,❓ op data nahi,1.29
+CEATLTD,56.0,3328.6,⭐ QUALITY (trend upar + cash asli),1.51,0,❌,✅ operations-driven,2.9
+CGPOWER,55.6,867.7,😐 average,1.4,0,❌,✅ operations-driven,0.79
+SHOPERSTOP,54.8,377.8,⚠️ mixed signals,2.01,0,❌,✅ operations-driven,14.82
+MPHASIS,54.5,2288.1,😐 average,1.1,0,❌,✅ operations-driven,1.01
+OBEROIRLTY,54.5,1821.2,🚩 CASH PROBLEM,1.21,0,❌,✅ operations-driven,0.46
+ORIENTELEC,54.2,170.7,⭐ QUALITY (trend upar + cash asli),2.66,0,❌,✅ operations-driven,1.53
+COROMANDEL,54.0,1980.8,⚠️ mixed signals,0.72,0,❌,✅ operations-driven,0.79
+BPCL,54.0,310.1,⚠️ mixed signals,0.71,0,❌,✅ operations-driven,1.8
+ICICIPRULI,53.0,500.5,⚠️ mixed signals,1.3,0,❌,❓ op data nahi,—
+ROSSARI,52.4,489.8,😐 average,0.51,0,❌,✅ operations-driven,0.76
+WIPRO,52.3,175.1,😐 average,0.81,0,❌,✅ operations-driven,1.28
+DALBHARAT,52.0,1810.8,😐 average,1.09,0,❌,✅ operations-driven,2.52
+UNITDSPR,51.3,1467.2,😐 average,1.0,0,❌,✅ operations-driven,0.86
+SANGAMIND,50.9,615.8,🚩 CYCLICAL TRAP (5-saal me gira),3.4,0,❌,🚩 ONE-OFF SUSPECT,3.77
+TATATECH,50.0,711.0,⚠️ mixed signals,0.87,0,❌,✅ operations-driven,0.86
+KIRLPNU,50.0,1497.1,⭐ QUALITY (trend upar + cash asli),1.32,0,❌,✅ operations-driven,0.95
+CIPLA,49.9,1410.6,😐 average,0.87,0,❌,✅ operations-driven,1.02
+IOB,48.9,33.9,🚩 CASH PROBLEM,0.89,0,✅,❓ op data nahi,-0.54
+SHRIRAMFIN,48.4,1005.1,🚩 CASH PROBLEM,0.84,0,✅,❓ op data nahi,-3.21
+INDIGO,48.4,4985.0,⚠️ mixed signals,0.82,0,❌,✅ operations-driven,6.41
+SUNTECK,48.3,306.2,🚩 CASH PROBLEM,1.04,0,❌,✅ operations-driven,0.35
+ZFCVINDIA,48.2,2320.6,😐 average,1.67,0,❌,✅ operations-driven,0.93
+IIFL,47.6,556.5,🚩 CASH PROBLEM,0.9,0,✅,❓ op data nahi,-6.17
+MAHLOG,47.2,416.4,🚩 CYCLICAL TRAP (5-saal me gira),1.24,0,✅,🚩 ONE-OFF SUSPECT,—
+KOTAKBANK,47.2,384.8,⭐ QUALITY (trend upar + cash asli),1.07,0,❌,❓ op data nahi,0.98
+JINDALSAW,47.0,255.4,⚠️ mixed signals,0.45,0,❌,✅ operations-driven,1.65
+SAPPHIRE,45.5,179.1,⚠️ mixed signals,0.47,0,✅,🚩 ONE-OFF SUSPECT,6.75
+MAHABANK,45.4,81.0,🚩 CASH PROBLEM,0.99,0,❌,❓ op data nahi,0.33
+ICICIGI,44.6,1661.8,⚠️ mixed signals,1.91,0,❌,❓ op data nahi,—
+ROUTE,44.4,568.5,🚩 CYCLICAL TRAP (5-saal me gira),3.25,0,❌,✅ operations-driven,0.92
+AVANTEL,42.3,163.5,🚩 CYCLICAL TRAP (5-saal me gira),1.58,0,❌,✅ operations-driven,0.84
+INFY,41.7,1040.9,😐 average,0.97,0,❌,✅ operations-driven,1.14
+CYIENTDLM,41.0,670.5,🚩 CASH PROBLEM,1.55,0,❌,✅ operations-driven,-0.11
+INDUSINDBK,41.0,996.0,🚩 CYCLICAL TRAP (5-saal me gira),0.95,0,✅,❓ op data nahi,-0.51
+DRREDDY,41.0,1151.7,⚠️ mixed signals,1.44,0,❌,✅ operations-driven,1.04
+TATAELXSI,40.0,3538.0,⚠️ mixed signals,1.7,0,❌,✅ operations-driven,0.9
+CYIENT,39.5,840.0,🚩 CYCLICAL TRAP (5-saal me gira),1.09,0,❌,✅ operations-driven,1.28
+AAVAS,39.1,1379.0,🚩 CASH PROBLEM,0.54,0,❌,✅ operations-driven,-3.24
+BANDHANBNK,38.3,165.9,🚩 CYCLICAL TRAP (5-saal me gira),1.55,0,❌,❓ op data nahi,1.72
+CENTRALBK,38.1,31.0,🚩 CASH PROBLEM,1.17,0,❌,❓ op data nahi,-1.12
+INDIANB,38.0,826.1,🚩 CASH PROBLEM,1.5,0,❌,❓ op data nahi,-0.01
+AXISBANK,37.5,1227.3,😐 average,1.07,0,❌,❓ op data nahi,0.57
+SOLARA,36.5,492.0,🚩 CYCLICAL TRAP (5-saal me gira),1.45,0,✅,🚩 ONE-OFF SUSPECT,—
+ANGELONE,36.0,308.0,🚩 CASH PROBLEM,0.82,0,❌,✅ operations-driven,-1.35
+CANFINHOME,35.7,813.9,🚩 CASH PROBLEM,1.93,0,❌,❓ op data nahi,-2.71
+POONAWALLA,34.6,459.7,🚩 CYCLICAL TRAP (5-saal me gira),0.89,0,✅,🚩 ONE-OFF SUSPECT,-16.0
+SOUTHBANK,34.3,46.5,🚩 CASH PROBLEM,1.19,0,❌,❓ op data nahi,0.3
+UNIONBANK,34.1,170.5,🚩 CASH PROBLEM,1.2,0,❌,❓ op data nahi,-0.51
+TATACOMM,34.0,1775.3,🚩 CYCLICAL TRAP (5-saal me gira),0.78,0,❌,✅ operations-driven,2.67
+CSBBANK,27.8,340.9,🚩 CASH PROBLEM,0.79,0,❌,❓ op data nahi,-0.67
+SPANDANA,27.0,261.5,🚩 CYCLICAL TRAP (5-saal me gira),1.44,0,❌,🚩 ONE-OFF SUSPECT,—
+PSB,21.8,23.8,🚩 CASH PROBLEM,0.82,0,❌,❓ op data nahi,-0.24
+RBLBANK,20.2,352.9,🚩 CASH PROBLEM,1.23,0,❌,❓ op data nahi,0.18
