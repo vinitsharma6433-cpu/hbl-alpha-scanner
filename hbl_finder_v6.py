@@ -741,6 +741,8 @@ import os
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
+from email.mime.base import MIMEBase
+from email import encoders
 
 def send_email_report():
     sender = os.environ.get('SENDER_EMAIL')
@@ -748,16 +750,30 @@ def send_email_report():
     receiver = os.environ.get('RECEIVER_EMAIL')
     
     if not sender or not password or not receiver:
-        print("❌ Email credentials missing in environment variables!")
+        print("❌ Email credentials missing!")
         return
 
     msg = MIMEMultipart()
     msg['From'] = sender
     msg['To'] = receiver
-    msg['Subject'] = 'Daily HBL Finder Report'
+    msg['Subject'] = 'Daily HBL Finder Report - Stocks Found!'
 
-    body = "HBL Finder Scan Complete! Report generated successfully."
+    body = "Namaste!\n\nDaily HBL Finder Scan complete ho gaya hai.\nScanned report files (HTML & CSV) niche attach kar di gayi hain."
     msg.attach(MIMEText(body, 'plain'))
+
+    # Scanning directory for reports to attach
+    for file_name in os.listdir('.'):
+        if file_name.endswith('.html') or file_name.endswith('.csv'):
+            try:
+                with open(file_name, 'rb') as attachment:
+                    part = MIMEBase('application', 'octet-stream')
+                    part.set_payload(attachment.read())
+                    encoders.encode_base64(part)
+                    part.add_header('Content-Disposition', f'attachment; filename={file_name}')
+                    msg.attach(part)
+                    print(f"✅ Attached file: {file_name}")
+            except Exception as e:
+                print(f"❌ Could not attach {file_name}: {e}")
 
     try:
         server = smtplib.SMTP('smtp.gmail.com', 587)
@@ -765,7 +781,7 @@ def send_email_report():
         server.login(sender, password)
         server.sendmail(sender, receiver, msg.as_string())
         server.quit()
-        print("✅ Email successfully sent!")
+        print("✅ Email with attached reports successfully sent!")
     except Exception as e:
         print(f"❌ Failed to send email: {e}")
 
