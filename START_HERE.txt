@@ -1,0 +1,88 @@
+==========================================
+   HBL-FINDER v6  -  Trend + Cash Quality
+==========================================
+
+** ZIP ko pehle "Extract All" karo, PHIR andar ki file chalao **
+
+
+v6 ME KYA NAYA (BEPL research se seekha)
+------------------------------------------
+
+1. 5-SAAL KA TREND
+   v4 ne BEPL ko 86 score diya tha. Par jab humne annual report
+   dekhi to pata chala 5 saal me PAT Rs 350cr se 180cr AADHA
+   ho gaya, aur revenue CAGR -2.2% (ghata).
+   Ab machine ye KHUD pakadti hai:
+     "CYCLICAL TRAP (5-saal me gira)" tag + penalty
+   Test me BEPL ke asli numbers daale - machine ne -2.2% CAGR
+   aur -49% PAT-vs-peak dono pakad liye.
+
+2. CASH QUALITY (CFO / PAT)
+   Sabse bada fraud detector. Profit 180cr dikha rahe ho par
+   cash sirf 50cr aa raha? Profit KAAGZI hai.
+     CFO/PAT > 0.8x  = cash asli
+     CFO/PAT < 0.5x  = RED FLAG
+
+3. QUALITY TAG (har stock pe saaf label)
+     QUALITY       = trend upar + cash asli  (asli compounder)
+     CYCLICAL TRAP = quarter achha par 5-saal me gira
+     CASH PROBLEM  = profit kaagzi ho sakta hai
+
+
+PEHLI BAAR
+------------------------------------------
+  1. RUN_HBL.bat double-click -> "Run"
+  2. "5" dabao (libraries install, 2-3 min)
+  3. "2" dabao (scan + PDF)
+
+
+ROZ KA KAAM (30 second)
+------------------------------------------
+  RUN_HBL.bat -> "2" -> Enter
+  (v6 zyada data laata hai, 12-18 min lagega - sabar)
+
+  Report me "QUALITY" tag wale dhundo.
+  "CYCLICAL TRAP" wale se savdhaan.
+
+
+MENU
+------------------------------------------
+  [5] Install libraries
+  [2] FRESH scan + PDF     <- ROZ YE
+  [3] Poora scan + PDF
+  [1] Result Calendar
+  [6] Sirf PDF
+  [7] Entry/Exit Calculator
+  [8] Journal
+  [9] Peak/Trough
+  [4] Verify (3 mahine baad)
+
+
+FILES (sab ek folder me rehni chahiye)
+------------------------------------------
+  RUN_HBL.bat
+  hbl_finder_v6.py      <- naya scanner
+  make_pdf_report.py
+  entry_exit_calc.py
+  journal.py
+  peak_trough.py
+  universe_1000.txt
+
+AAPKI JOURNAL SAATH ME HAI (journal.csv):
+  BEPL (WATCH, Rs 122) + JUBLINGREA (WATCH, Rs 725)
+
+
+ERROR
+------------------------------------------
+  "python is not recognized" -> python.org install, "Add to PATH" tick
+  "No module named..."       -> [5] dabao
+  "can't open file"          -> ZIP "Extract All" karo pehle
+  "Koi fresh result nahi"    -> Ye error NAHI. Sahi jawab hai.
+
+
+YAAD RAKHO
+------------------------------------------
+  * Candidates deta hai, TIPS nahi.
+  * Promoter %/pledge Screener.in pe KHUD verify karo
+    (Yahoo ka Insider% GALAT hai).
+  * Educational tool. SEBI-registered advice nahi.
