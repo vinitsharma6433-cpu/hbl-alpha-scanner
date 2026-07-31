@@ -772,7 +772,7 @@ def send_email_report():
     else:
         html_content = "<h2>Daily HBL Scan Complete!</h2><p>Check attached CSV files for full details.</p>"
 
-    # Attach HTML body so it displays directly in Gmail
+    # Direct Gmail Display HTML Body
     msg.attach(MIMEText(html_content, 'html'))
 
     # Attach CSV Files for Backup
@@ -788,17 +788,17 @@ def send_email_report():
                     print(f"✅ Attached file: {file_name}")
             except Exception as e:
                 print(f"❌ Could not attach {file_name}: {e}")
-try:
+
+    try:
         server = smtplib.SMTP('smtp.gmail.com', 587)
         server.starttls()
         server.login(sender, password)
         server.sendmail(sender, receiver, msg.as_string())
         server.quit()
-        print("✅ Stylish HTML Email with attachments successfully sent!")
+        print("✅ Stylish HTML Email sent successfully!")
     except Exception as e:
         print(f"❌ Failed to send email: {e}")
 
 if __name__ == "__main__":
     main()
     send_email_report()
-    
