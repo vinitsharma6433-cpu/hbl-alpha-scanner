@@ -737,5 +737,38 @@ def main():
     print("\n⚠️  Promoter %/pledge Screener.in pe khud verify karo.")
 
 
+import os
+import smtplib
+from email.mime.text import MIMEText
+from email.mime.multipart import MIMEMultipart
+
+def send_email_report():
+    sender = os.environ.get('SENDER_EMAIL')
+    password = os.environ.get('EMAIL_PASSWORD')
+    receiver = os.environ.get('RECEIVER_EMAIL')
+    
+    if not sender or not password or not receiver:
+        print("❌ Email credentials missing in environment variables!")
+        return
+
+    msg = MIMEMultipart()
+    msg['From'] = sender
+    msg['To'] = receiver
+    msg['Subject'] = 'Daily HBL Finder Report'
+
+    body = "HBL Finder Scan Complete! Report generated successfully."
+    msg.attach(MIMEText(body, 'plain'))
+
+    try:
+        server = smtplib.SMTP('smtp.gmail.com', 587)
+        server.starttls()
+        server.login(sender, password)
+        server.sendmail(sender, receiver, msg.as_string())
+        server.quit()
+        print("✅ Email successfully sent!")
+    except Exception as e:
+        print(f"❌ Failed to send email: {e}")
+
 if __name__ == "__main__":
     main()
+    send_email_report()
