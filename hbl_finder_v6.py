@@ -753,17 +753,31 @@ def send_email_report():
         print("❌ Email credentials missing!")
         return
 
-    msg = MIMEMultipart()
+    msg = MIMEMultipart('alternative')
     msg['From'] = sender
     msg['To'] = receiver
-    msg['Subject'] = 'Daily HBL Finder Report - Stocks Found!'
+    msg['Subject'] = '🔥 Today HBL Best Stock Pick & Scan Report'
 
-    body = "Namaste!\n\nDaily HBL Finder Scan complete ho gaya hai.\nScanned report files (HTML & CSV) niche attach kar di gayi hain."
-    msg.attach(MIMEText(body, 'plain'))
+    # Finding generated HTML report
+    html_file = None
+    for f in os.listdir('.'):
+        if f.startswith('hbl_report_') and f.endswith('.html'):
+            html_file = f
+            break
 
-    # Scanning directory for reports to attach
+    html_content = ""
+    if html_file and os.path.exists(html_file):
+        with open(html_file, 'r', encoding='utf-8') as f:
+            html_content = f.read()
+    else:
+        html_content = "<h2>Daily HBL Scan Complete!</h2><p>Check attached CSV files for full details.</p>"
+
+    # Attach HTML body so it displays directly in Gmail
+    msg.attach(MIMEText(html_content, 'html'))
+
+    # Attach CSV Files for Backup
     for file_name in os.listdir('.'):
-        if file_name.endswith('.html') or file_name.endswith('.csv'):
+        if file_name.endswith('.csv'):
             try:
                 with open(file_name, 'rb') as attachment:
                     part = MIMEBase('application', 'octet-stream')
@@ -774,17 +788,17 @@ def send_email_report():
                     print(f"✅ Attached file: {file_name}")
             except Exception as e:
                 print(f"❌ Could not attach {file_name}: {e}")
-
-    try:
+try:
         server = smtplib.SMTP('smtp.gmail.com', 587)
         server.starttls()
         server.login(sender, password)
         server.sendmail(sender, receiver, msg.as_string())
         server.quit()
-        print("✅ Email with attached reports successfully sent!")
+        print("✅ Stylish HTML Email with attachments successfully sent!")
     except Exception as e:
         print(f"❌ Failed to send email: {e}")
 
 if __name__ == "__main__":
     main()
     send_email_report()
+    
